@@ -1,0 +1,717 @@
+{
+  "source_reconciliation": {
+    "clean_orders_total": 12000,
+    "orders_by_status": {
+      "Dispatched": 10850,
+      "Cancelled": 1150
+    },
+    "clean_shipments_total": 10850,
+    "shipments_by_status": {
+      "RTO_Returned": 1032,
+      "Delivered": 9759,
+      "Lost_In_Transit": 59
+    },
+    "total_clean_orders_gmv_inr": 55406030,
+    "total_delivered_gmv_source_inr": 44597580,
+    "p1_delivered_count_reconciled": 9759,
+    "p2a_seller_gmv_reconciled_inr": 44597580,
+    "p2a_gmv_variance_inr": 0,
+    "p2b_terminal_shipments_reconciled": 10791
+  },
+  "problem_1_sla_breach": {
+    "overall_delivered": 9759,
+    "overall_breached": 1767,
+    "overall_breach_rate_pct": 18.11,
+    "overall_avg_delay_days_breached": 2.54,
+    "overall_avg_rating_on_time": 4.25,
+    "overall_avg_rating_breached": 2.51,
+    "by_fulfillment_and_tier": [
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 1",
+        "delivered_shipments": 3080,
+        "breached_shipments": 207,
+        "sla_breach_rate_pct": 6.72,
+        "avg_delay_days_when_breached": 2.59,
+        "avg_customer_rating": 4.1
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 2",
+        "delivered_shipments": 2301,
+        "breached_shipments": 270,
+        "sla_breach_rate_pct": 11.73,
+        "avg_delay_days_when_breached": 2.59,
+        "avg_customer_rating": 4.05
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 3",
+        "delivered_shipments": 882,
+        "breached_shipments": 175,
+        "sla_breach_rate_pct": 19.84,
+        "avg_delay_days_when_breached": 2.66,
+        "avg_customer_rating": 3.85
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 1",
+        "delivered_shipments": 1712,
+        "breached_shipments": 474,
+        "sla_breach_rate_pct": 27.69,
+        "avg_delay_days_when_breached": 2.56,
+        "avg_customer_rating": 3.79
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 2",
+        "delivered_shipments": 1280,
+        "breached_shipments": 420,
+        "sla_breach_rate_pct": 32.81,
+        "avg_delay_days_when_breached": 2.55,
+        "avg_customer_rating": 3.68
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 3",
+        "delivered_shipments": 504,
+        "breached_shipments": 221,
+        "sla_breach_rate_pct": 43.85,
+        "avg_delay_days_when_breached": 2.33,
+        "avg_customer_rating": 3.35
+      }
+    ],
+    "ranked_cohorts_n_ge_100": [
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "ShadowShip",
+        "delivered_shipments": 159,
+        "breached_shipments": 80,
+        "sla_breach_rate_pct": 50.31,
+        "avg_delay_days_when_breached": 2.48,
+        "avg_rating_on_time": 4.16,
+        "avg_rating_breached": 2.56,
+        "rating_gap": 1.6
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "BlueDartX",
+        "delivered_shipments": 118,
+        "breached_shipments": 50,
+        "sla_breach_rate_pct": 42.37,
+        "avg_delay_days_when_breached": 2.32,
+        "avg_rating_on_time": 4.36,
+        "avg_rating_breached": 2.44,
+        "rating_gap": 1.92
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "ShadowShip",
+        "delivered_shipments": 407,
+        "breached_shipments": 160,
+        "sla_breach_rate_pct": 39.31,
+        "avg_delay_days_when_breached": 2.48,
+        "avg_rating_on_time": 4.24,
+        "avg_rating_breached": 2.79,
+        "rating_gap": 1.45
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "DelhiveryPro",
+        "delivered_shipments": 161,
+        "breached_shipments": 61,
+        "sla_breach_rate_pct": 37.89,
+        "avg_delay_days_when_breached": 2.18,
+        "avg_rating_on_time": 4.15,
+        "avg_rating_breached": 2.4,
+        "rating_gap": 1.75
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "ShadowShip",
+        "delivered_shipments": 566,
+        "breached_shipments": 204,
+        "sla_breach_rate_pct": 36.04,
+        "avg_delay_days_when_breached": 2.63,
+        "avg_rating_on_time": 4.33,
+        "avg_rating_breached": 2.6,
+        "rating_gap": 1.73
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "BlueDartX",
+        "delivered_shipments": 306,
+        "breached_shipments": 101,
+        "sla_breach_rate_pct": 33.01,
+        "avg_delay_days_when_breached": 2.55,
+        "avg_rating_on_time": 4.32,
+        "avg_rating_breached": 2.54,
+        "rating_gap": 1.78
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "DelhiveryPro",
+        "delivered_shipments": 426,
+        "breached_shipments": 128,
+        "sla_breach_rate_pct": 30.05,
+        "avg_delay_days_when_breached": 2.68,
+        "avg_rating_on_time": 4.26,
+        "avg_rating_breached": 2.31,
+        "rating_gap": 1.95
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "DelhiveryPro",
+        "delivered_shipments": 193,
+        "breached_shipments": 54,
+        "sla_breach_rate_pct": 27.98,
+        "avg_delay_days_when_breached": 2.81,
+        "avg_rating_on_time": 4.18,
+        "avg_rating_breached": 2.18,
+        "rating_gap": 2.0
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "ShadowShip",
+        "delivered_shipments": 185,
+        "breached_shipments": 49,
+        "sla_breach_rate_pct": 26.49,
+        "avg_delay_days_when_breached": 2.45,
+        "avg_rating_on_time": 4.33,
+        "avg_rating_breached": 2.67,
+        "rating_gap": 1.66
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "DelhiveryPro",
+        "delivered_shipments": 602,
+        "breached_shipments": 157,
+        "sla_breach_rate_pct": 26.08,
+        "avg_delay_days_when_breached": 2.45,
+        "avg_rating_on_time": 4.23,
+        "avg_rating_breached": 2.52,
+        "rating_gap": 1.71
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "BlueDartX",
+        "delivered_shipments": 347,
+        "breached_shipments": 77,
+        "sla_breach_rate_pct": 22.19,
+        "avg_delay_days_when_breached": 2.71,
+        "avg_rating_on_time": 4.34,
+        "avg_rating_breached": 2.58,
+        "rating_gap": 1.76
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "QuickExpress",
+        "delivered_shipments": 141,
+        "breached_shipments": 31,
+        "sla_breach_rate_pct": 21.99,
+        "avg_delay_days_when_breached": 2.32,
+        "avg_rating_on_time": 4.24,
+        "avg_rating_breached": 2.35,
+        "rating_gap": 1.89
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "ShadowShip",
+        "delivered_shipments": 231,
+        "breached_shipments": 47,
+        "sla_breach_rate_pct": 20.35,
+        "avg_delay_days_when_breached": 2.7,
+        "avg_rating_on_time": 4.37,
+        "avg_rating_breached": 2.77,
+        "rating_gap": 1.6
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "QuickExpress",
+        "delivered_shipments": 197,
+        "breached_shipments": 36,
+        "sla_breach_rate_pct": 18.27,
+        "avg_delay_days_when_breached": 2.31,
+        "avg_rating_on_time": 4.31,
+        "avg_rating_breached": 2.25,
+        "rating_gap": 2.06
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "BlueDartX",
+        "delivered_shipments": 248,
+        "breached_shipments": 42,
+        "sla_breach_rate_pct": 16.94,
+        "avg_delay_days_when_breached": 2.5,
+        "avg_rating_on_time": 4.29,
+        "avg_rating_breached": 2.91,
+        "rating_gap": 1.38
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "QuickExpress",
+        "delivered_shipments": 374,
+        "breached_shipments": 58,
+        "sla_breach_rate_pct": 15.51,
+        "avg_delay_days_when_breached": 2.66,
+        "avg_rating_on_time": 4.18,
+        "avg_rating_breached": 2.35,
+        "rating_gap": 1.83
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "DelhiveryPro",
+        "delivered_shipments": 473,
+        "breached_shipments": 67,
+        "sla_breach_rate_pct": 14.16,
+        "avg_delay_days_when_breached": 2.58,
+        "avg_rating_on_time": 4.18,
+        "avg_rating_breached": 2.68,
+        "rating_gap": 1.5
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "BlueDartX",
+        "delivered_shipments": 653,
+        "breached_shipments": 74,
+        "sla_breach_rate_pct": 11.33,
+        "avg_delay_days_when_breached": 2.66,
+        "avg_rating_on_time": 4.25,
+        "avg_rating_breached": 2.23,
+        "rating_gap": 2.02
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "DelhiveryPro",
+        "delivered_shipments": 626,
+        "breached_shipments": 60,
+        "sla_breach_rate_pct": 9.58,
+        "avg_delay_days_when_breached": 2.58,
+        "avg_rating_on_time": 4.24,
+        "avg_rating_breached": 2.63,
+        "rating_gap": 1.61
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 2",
+        "carrier_partner": "QuickExpress",
+        "delivered_shipments": 990,
+        "breached_shipments": 80,
+        "sla_breach_rate_pct": 8.08,
+        "avg_delay_days_when_breached": 2.61,
+        "avg_rating_on_time": 4.32,
+        "avg_rating_breached": 2.45,
+        "rating_gap": 1.87
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "BlueDartX",
+        "delivered_shipments": 923,
+        "breached_shipments": 55,
+        "sla_breach_rate_pct": 5.96,
+        "avg_delay_days_when_breached": 2.6,
+        "avg_rating_on_time": 4.16,
+        "avg_rating_breached": 2.59,
+        "rating_gap": 1.57
+      },
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 1",
+        "carrier_partner": "QuickExpress",
+        "delivered_shipments": 1300,
+        "breached_shipments": 45,
+        "sla_breach_rate_pct": 3.46,
+        "avg_delay_days_when_breached": 2.49,
+        "avg_rating_on_time": 4.23,
+        "avg_rating_breached": 2.34,
+        "rating_gap": 1.89
+      }
+    ],
+    "excluded_small_sample_cells_lt_100": [
+      {
+        "fulfillment_model": "Platform-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "ShadowShip",
+        "delivered_shipments": 67,
+        "breached_shipments": 21,
+        "sla_breach_rate_pct": 31.34,
+        "avg_delay_days_when_breached": 2.62,
+        "avg_rating_on_time": 4.5,
+        "avg_rating_breached": 2.53,
+        "rating_gap": 1.97
+      },
+      {
+        "fulfillment_model": "Seller-Fulfilled",
+        "city_tier": "Tier 3",
+        "carrier_partner": "QuickExpress",
+        "delivered_shipments": 66,
+        "breached_shipments": 30,
+        "sla_breach_rate_pct": 45.45,
+        "avg_delay_days_when_breached": 2.23,
+        "avg_rating_on_time": 4.07,
+        "avg_rating_breached": 1.96,
+        "rating_gap": 2.11
+      }
+    ]
+  },
+  "problem_2_commercial_risk": {
+    "pareto_summary": {
+      "total_active_sellers": 150,
+      "total_delivered_gmv_inr": 44597580,
+      "total_delivered_gmv_crores": 4.46,
+      "top_10pct_sellers_count": 15,
+      "top_10pct_gmv_share_pct": 39.13,
+      "top_20pct_sellers_count": 30,
+      "top_20pct_gmv_share_pct": 64.79,
+      "top_50pct_sellers_count": 75,
+      "top_50pct_gmv_share_pct": 91.96
+    },
+    "tier_summary": [
+      {
+        "seller_tier": "Enterprise",
+        "seller_count": 30,
+        "delivered_gmv_inr": 28894410,
+        "delivered_gmv_lakhs": 288.94,
+        "gmv_share_pct": 64.79,
+        "avg_rto_rate_pct": 9.01,
+        "avg_late_dispatch_pct": 12.35
+      },
+      {
+        "seller_tier": "Growth",
+        "seller_count": 45,
+        "delivered_gmv_inr": 12111950,
+        "delivered_gmv_lakhs": 121.12,
+        "gmv_share_pct": 27.16,
+        "avg_rto_rate_pct": 10.22,
+        "avg_late_dispatch_pct": 18.26
+      },
+      {
+        "seller_tier": "Long-Tail",
+        "seller_count": 75,
+        "delivered_gmv_inr": 3591220,
+        "delivered_gmv_lakhs": 35.91,
+        "gmv_share_pct": 8.05,
+        "avg_rto_rate_pct": 11.02,
+        "avg_late_dispatch_pct": 34.21
+      }
+    ],
+    "top_10_sellers_by_gmv": [
+      {
+        "seller_id": "SLR-1028",
+        "seller_name": "Merchant_1028_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 343,
+        "delivered_orders": 306,
+        "delivered_gmv_inr": 1493710,
+        "gmv_share_pct": 3.35,
+        "rto_rate_pct": 10.79,
+        "late_dispatch_gt48h_pct": 44.02
+      },
+      {
+        "seller_id": "SLR-1013",
+        "seller_name": "Merchant_1013_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 297,
+        "delivered_orders": 260,
+        "delivered_gmv_inr": 1318230,
+        "gmv_share_pct": 2.96,
+        "rto_rate_pct": 11.45,
+        "late_dispatch_gt48h_pct": 45.12
+      },
+      {
+        "seller_id": "SLR-1011",
+        "seller_name": "Merchant_1011_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 287,
+        "delivered_orders": 258,
+        "delivered_gmv_inr": 1268420,
+        "gmv_share_pct": 2.84,
+        "rto_rate_pct": 9.41,
+        "late_dispatch_gt48h_pct": 0.0
+      },
+      {
+        "seller_id": "SLR-1025",
+        "seller_name": "Merchant_1025_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 292,
+        "delivered_orders": 262,
+        "delivered_gmv_inr": 1228930,
+        "gmv_share_pct": 2.76,
+        "rto_rate_pct": 9.25,
+        "late_dispatch_gt48h_pct": 0.0
+      },
+      {
+        "seller_id": "SLR-1004",
+        "seller_name": "Merchant_1004_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 287,
+        "delivered_orders": 252,
+        "delivered_gmv_inr": 1210390,
+        "gmv_share_pct": 2.71,
+        "rto_rate_pct": 11.5,
+        "late_dispatch_gt48h_pct": 42.16
+      },
+      {
+        "seller_id": "SLR-1014",
+        "seller_name": "Merchant_1014_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 255,
+        "delivered_orders": 241,
+        "delivered_gmv_inr": 1164760,
+        "gmv_share_pct": 2.61,
+        "rto_rate_pct": 5.49,
+        "late_dispatch_gt48h_pct": 0.0
+      },
+      {
+        "seller_id": "SLR-1007",
+        "seller_name": "Merchant_1007_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 277,
+        "delivered_orders": 248,
+        "delivered_gmv_inr": 1143640,
+        "gmv_share_pct": 2.56,
+        "rto_rate_pct": 9.39,
+        "late_dispatch_gt48h_pct": 0.0
+      },
+      {
+        "seller_id": "SLR-1001",
+        "seller_name": "Merchant_1001_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 267,
+        "delivered_orders": 245,
+        "delivered_gmv_inr": 1128040,
+        "gmv_share_pct": 2.53,
+        "rto_rate_pct": 7.87,
+        "late_dispatch_gt48h_pct": 0.0
+      },
+      {
+        "seller_id": "SLR-1016",
+        "seller_name": "Merchant_1016_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 260,
+        "delivered_orders": 245,
+        "delivered_gmv_inr": 1116770,
+        "gmv_share_pct": 2.5,
+        "rto_rate_pct": 5.77,
+        "late_dispatch_gt48h_pct": 0.0
+      },
+      {
+        "seller_id": "SLR-1029",
+        "seller_name": "Merchant_1029_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Platform-Fulfilled",
+        "total_shipments": 259,
+        "delivered_orders": 235,
+        "delivered_gmv_inr": 1109360,
+        "gmv_share_pct": 2.49,
+        "rto_rate_pct": 8.11,
+        "late_dispatch_gt48h_pct": 0.0
+      }
+    ],
+    "highest_defect_sellers_n_ge_50": [
+      {
+        "seller_id": "SLR-1038",
+        "seller_name": "Merchant_1038_Gro",
+        "seller_tier": "Growth",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 75,
+        "delivered_orders": 65,
+        "delivered_gmv_inr": 277820,
+        "gmv_share_pct": 0.62,
+        "rto_rate_pct": 13.33,
+        "late_dispatch_gt48h_pct": 56.0
+      },
+      {
+        "seller_id": "SLR-1055",
+        "seller_name": "Merchant_1055_Gro",
+        "seller_tier": "Growth",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 61,
+        "delivered_orders": 53,
+        "delivered_gmv_inr": 284620,
+        "gmv_share_pct": 0.64,
+        "rto_rate_pct": 13.11,
+        "late_dispatch_gt48h_pct": 52.46
+      },
+      {
+        "seller_id": "SLR-1045",
+        "seller_name": "Merchant_1045_Gro",
+        "seller_tier": "Growth",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 110,
+        "delivered_orders": 93,
+        "delivered_gmv_inr": 375270,
+        "gmv_share_pct": 0.84,
+        "rto_rate_pct": 15.45,
+        "late_dispatch_gt48h_pct": 44.55
+      },
+      {
+        "seller_id": "SLR-1010",
+        "seller_name": "Merchant_1010_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 169,
+        "delivered_orders": 147,
+        "delivered_gmv_inr": 659550,
+        "gmv_share_pct": 1.48,
+        "rto_rate_pct": 13.02,
+        "late_dispatch_gt48h_pct": 45.56
+      },
+      {
+        "seller_id": "SLR-1047",
+        "seller_name": "Merchant_1047_Gro",
+        "seller_tier": "Growth",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 90,
+        "delivered_orders": 80,
+        "delivered_gmv_inr": 309610,
+        "gmv_share_pct": 0.69,
+        "rto_rate_pct": 11.11,
+        "late_dispatch_gt48h_pct": 46.67
+      },
+      {
+        "seller_id": "SLR-1063",
+        "seller_name": "Merchant_1063_Gro",
+        "seller_tier": "Growth",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 82,
+        "delivered_orders": 71,
+        "delivered_gmv_inr": 406680,
+        "gmv_share_pct": 0.91,
+        "rto_rate_pct": 13.41,
+        "late_dispatch_gt48h_pct": 43.9
+      },
+      {
+        "seller_id": "SLR-1013",
+        "seller_name": "Merchant_1013_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 297,
+        "delivered_orders": 260,
+        "delivered_gmv_inr": 1318230,
+        "gmv_share_pct": 2.96,
+        "rto_rate_pct": 11.45,
+        "late_dispatch_gt48h_pct": 45.12
+      },
+      {
+        "seller_id": "SLR-1023",
+        "seller_name": "Merchant_1023_Ent",
+        "seller_tier": "Enterprise",
+        "fulfillment_model": "Seller-Fulfilled",
+        "total_shipments": 204,
+        "delivered_orders": 182,
+        "delivered_gmv_inr": 769310,
+        "gmv_share_pct": 1.73,
+        "rto_rate_pct": 10.29,
+        "late_dispatch_gt48h_pct": 46.08
+      }
+    ],
+    "rto_by_payment_method": [
+      {
+        "payment_method": "COD",
+        "terminal_shipments": 3042,
+        "rto_shipments": 678,
+        "rto_rate_pct": 22.29,
+        "direct_lost_freight_inr": 91160,
+        "rto_gmv_returned_inr": 3360950
+      },
+      {
+        "payment_method": "Card",
+        "terminal_shipments": 2201,
+        "rto_shipments": 103,
+        "rto_rate_pct": 4.68,
+        "direct_lost_freight_inr": 14055,
+        "rto_gmv_returned_inr": 537200
+      },
+      {
+        "payment_method": "Wallet",
+        "terminal_shipments": 1095,
+        "rto_shipments": 51,
+        "rto_rate_pct": 4.66,
+        "direct_lost_freight_inr": 6705,
+        "rto_gmv_returned_inr": 251050
+      },
+      {
+        "payment_method": "UPI",
+        "terminal_shipments": 4453,
+        "rto_shipments": 200,
+        "rto_rate_pct": 4.49,
+        "direct_lost_freight_inr": 26245,
+        "rto_gmv_returned_inr": 820540
+      }
+    ],
+    "cod_rto_by_category_n_ge_100": [
+      {
+        "category": "Fashion & Apparel",
+        "cod_terminal_shipments": 770,
+        "cod_rto_shipments": 204,
+        "cod_rto_rate_pct": 26.49,
+        "cod_lost_freight_inr": 22925
+      },
+      {
+        "category": "Electronics & Audio",
+        "cod_terminal_shipments": 615,
+        "cod_rto_shipments": 154,
+        "cod_rto_rate_pct": 25.04,
+        "cod_lost_freight_inr": 28265
+      },
+      {
+        "category": "Books & Stationery",
+        "cod_terminal_shipments": 318,
+        "cod_rto_shipments": 69,
+        "cod_rto_rate_pct": 21.7,
+        "cod_lost_freight_inr": 5795
+      },
+      {
+        "category": "Sports & Fitness",
+        "cod_terminal_shipments": 327,
+        "cod_rto_shipments": 69,
+        "cod_rto_rate_pct": 21.1,
+        "cod_lost_freight_inr": 11070
+      },
+      {
+        "category": "Home & Kitchen",
+        "cod_terminal_shipments": 544,
+        "cod_rto_shipments": 101,
+        "cod_rto_rate_pct": 18.57,
+        "cod_lost_freight_inr": 15775
+      },
+      {
+        "category": "Beauty & Personal Care",
+        "cod_terminal_shipments": 468,
+        "cod_rto_shipments": 81,
+        "cod_rto_rate_pct": 17.31,
+        "cod_lost_freight_inr": 7330
+      }
+    ]
+  }
+}

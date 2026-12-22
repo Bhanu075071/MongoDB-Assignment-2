@@ -1,0 +1,1202 @@
+[
+  {
+    "seller_id": "SLR-1001",
+    "seller_name": "Merchant_1001_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-11-10"
+  },
+  {
+    "seller_id": "SLR-1002",
+    "seller_name": "Merchant_1002_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-05-15"
+  },
+  {
+    "seller_id": "SLR-1003",
+    "seller_name": "Merchant_1003_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-01-05"
+  },
+  {
+    "seller_id": "SLR-1004",
+    "seller_name": "Merchant_1004_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-10-17"
+  },
+  {
+    "seller_id": "SLR-1005",
+    "seller_name": "Merchant_1005_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2024-02-07"
+  },
+  {
+    "seller_id": "SLR-1006",
+    "seller_name": "Merchant_1006_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-07-13"
+  },
+  {
+    "seller_id": "SLR-1007",
+    "seller_name": "Merchant_1007_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-05-20"
+  },
+  {
+    "seller_id": "SLR-1008",
+    "seller_name": "Merchant_1008_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-04-22"
+  },
+  {
+    "seller_id": "SLR-1009",
+    "seller_name": "Merchant_1009_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-08-08"
+  },
+  {
+    "seller_id": "SLR-1010",
+    "seller_name": "Merchant_1010_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-05-28"
+  },
+  {
+    "seller_id": "SLR-1011",
+    "seller_name": "Merchant_1011_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-12-10"
+  },
+  {
+    "seller_id": "SLR-1012",
+    "seller_name": "Merchant_1012_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-12-31"
+  },
+  {
+    "seller_id": "SLR-1013",
+    "seller_name": "Merchant_1013_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-05-17"
+  },
+  {
+    "seller_id": "SLR-1014",
+    "seller_name": "Merchant_1014_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-01-09"
+  },
+  {
+    "seller_id": "SLR-1015",
+    "seller_name": "Merchant_1015_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-10-26"
+  },
+  {
+    "seller_id": "SLR-1016",
+    "seller_name": "Merchant_1016_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-12-15"
+  },
+  {
+    "seller_id": "SLR-1017",
+    "seller_name": "Merchant_1017_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-11-07"
+  },
+  {
+    "seller_id": "SLR-1018",
+    "seller_name": "Merchant_1018_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-08-21"
+  },
+  {
+    "seller_id": "SLR-1019",
+    "seller_name": "Merchant_1019_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-09-21"
+  },
+  {
+    "seller_id": "SLR-1020",
+    "seller_name": "Merchant_1020_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-02-15"
+  },
+  {
+    "seller_id": "SLR-1021",
+    "seller_name": "Merchant_1021_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-11-01"
+  },
+  {
+    "seller_id": "SLR-1022",
+    "seller_name": "Merchant_1022_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-01-24"
+  },
+  {
+    "seller_id": "SLR-1023",
+    "seller_name": "Merchant_1023_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-10-06"
+  },
+  {
+    "seller_id": "SLR-1024",
+    "seller_name": "Merchant_1024_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2025-02-04"
+  },
+  {
+    "seller_id": "SLR-1025",
+    "seller_name": "Merchant_1025_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-04-10"
+  },
+  {
+    "seller_id": "SLR-1026",
+    "seller_name": "Merchant_1026_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-11-26"
+  },
+  {
+    "seller_id": "SLR-1027",
+    "seller_name": "Merchant_1027_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2024-07-21"
+  },
+  {
+    "seller_id": "SLR-1028",
+    "seller_name": "Merchant_1028_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-06-23"
+  },
+  {
+    "seller_id": "SLR-1029",
+    "seller_name": "Merchant_1029_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-09-18"
+  },
+  {
+    "seller_id": "SLR-1030",
+    "seller_name": "Merchant_1030_Ent",
+    "seller_tier": "Enterprise",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-03-27"
+  },
+  {
+    "seller_id": "SLR-1031",
+    "seller_name": "Merchant_1031_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-07-19"
+  },
+  {
+    "seller_id": "SLR-1032",
+    "seller_name": "Merchant_1032_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-01-02"
+  },
+  {
+    "seller_id": "SLR-1033",
+    "seller_name": "Merchant_1033_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-02-04"
+  },
+  {
+    "seller_id": "SLR-1034",
+    "seller_name": "Merchant_1034_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-03-31"
+  },
+  {
+    "seller_id": "SLR-1035",
+    "seller_name": "Merchant_1035_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-12-17"
+  },
+  {
+    "seller_id": "SLR-1036",
+    "seller_name": "Merchant_1036_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-09-30"
+  },
+  {
+    "seller_id": "SLR-1037",
+    "seller_name": "Merchant_1037_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-05-23"
+  },
+  {
+    "seller_id": "SLR-1038",
+    "seller_name": "Merchant_1038_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-02-09"
+  },
+  {
+    "seller_id": "SLR-1039",
+    "seller_name": "Merchant_1039_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-09-12"
+  },
+  {
+    "seller_id": "SLR-1040",
+    "seller_name": "Merchant_1040_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2025-02-23"
+  },
+  {
+    "seller_id": "SLR-1041",
+    "seller_name": "Merchant_1041_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-05-01"
+  },
+  {
+    "seller_id": "SLR-1042",
+    "seller_name": "Merchant_1042_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-12-06"
+  },
+  {
+    "seller_id": "SLR-1043",
+    "seller_name": "Merchant_1043_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-03-14"
+  },
+  {
+    "seller_id": "SLR-1044",
+    "seller_name": "Merchant_1044_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-04-02"
+  },
+  {
+    "seller_id": "SLR-1045",
+    "seller_name": "Merchant_1045_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-01-05"
+  },
+  {
+    "seller_id": "SLR-1046",
+    "seller_name": "Merchant_1046_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-05-30"
+  },
+  {
+    "seller_id": "SLR-1047",
+    "seller_name": "Merchant_1047_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-06-26"
+  },
+  {
+    "seller_id": "SLR-1048",
+    "seller_name": "Merchant_1048_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-05-14"
+  },
+  {
+    "seller_id": "SLR-1049",
+    "seller_name": "Merchant_1049_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-12-02"
+  },
+  {
+    "seller_id": "SLR-1050",
+    "seller_name": "Merchant_1050_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-04-01"
+  },
+  {
+    "seller_id": "SLR-1051",
+    "seller_name": "Merchant_1051_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-04-22"
+  },
+  {
+    "seller_id": "SLR-1052",
+    "seller_name": "Merchant_1052_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-06-18"
+  },
+  {
+    "seller_id": "SLR-1053",
+    "seller_name": "Merchant_1053_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2025-01-10"
+  },
+  {
+    "seller_id": "SLR-1054",
+    "seller_name": "Merchant_1054_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2024-08-14"
+  },
+  {
+    "seller_id": "SLR-1055",
+    "seller_name": "Merchant_1055_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-03-10"
+  },
+  {
+    "seller_id": "SLR-1056",
+    "seller_name": "Merchant_1056_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-12-17"
+  },
+  {
+    "seller_id": "SLR-1057",
+    "seller_name": "Merchant_1057_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2025-01-29"
+  },
+  {
+    "seller_id": "SLR-1058",
+    "seller_name": "Merchant_1058_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-08-20"
+  },
+  {
+    "seller_id": "SLR-1059",
+    "seller_name": "Merchant_1059_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-08-21"
+  },
+  {
+    "seller_id": "SLR-1060",
+    "seller_name": "Merchant_1060_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-04-23"
+  },
+  {
+    "seller_id": "SLR-1061",
+    "seller_name": "Merchant_1061_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-08-22"
+  },
+  {
+    "seller_id": "SLR-1062",
+    "seller_name": "Merchant_1062_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-07-31"
+  },
+  {
+    "seller_id": "SLR-1063",
+    "seller_name": "Merchant_1063_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2024-10-30"
+  },
+  {
+    "seller_id": "SLR-1064",
+    "seller_name": "Merchant_1064_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-02-07"
+  },
+  {
+    "seller_id": "SLR-1065",
+    "seller_name": "Merchant_1065_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-02-11"
+  },
+  {
+    "seller_id": "SLR-1066",
+    "seller_name": "Merchant_1066_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-12-01"
+  },
+  {
+    "seller_id": "SLR-1067",
+    "seller_name": "Merchant_1067_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-09-02"
+  },
+  {
+    "seller_id": "SLR-1068",
+    "seller_name": "Merchant_1068_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-09-26"
+  },
+  {
+    "seller_id": "SLR-1069",
+    "seller_name": "Merchant_1069_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-05-29"
+  },
+  {
+    "seller_id": "SLR-1070",
+    "seller_name": "Merchant_1070_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2025-01-22"
+  },
+  {
+    "seller_id": "SLR-1071",
+    "seller_name": "Merchant_1071_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-06-08"
+  },
+  {
+    "seller_id": "SLR-1072",
+    "seller_name": "Merchant_1072_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-01-04"
+  },
+  {
+    "seller_id": "SLR-1073",
+    "seller_name": "Merchant_1073_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-12-09"
+  },
+  {
+    "seller_id": "SLR-1074",
+    "seller_name": "Merchant_1074_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-01-25"
+  },
+  {
+    "seller_id": "SLR-1075",
+    "seller_name": "Merchant_1075_Gro",
+    "seller_tier": "Growth",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-01-21"
+  },
+  {
+    "seller_id": "SLR-1076",
+    "seller_name": "Merchant_1076_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2024-04-29"
+  },
+  {
+    "seller_id": "SLR-1077",
+    "seller_name": "Merchant_1077_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-10-02"
+  },
+  {
+    "seller_id": "SLR-1078",
+    "seller_name": "Merchant_1078_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-08-24"
+  },
+  {
+    "seller_id": "SLR-1079",
+    "seller_name": "Merchant_1079_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-09-06"
+  },
+  {
+    "seller_id": "SLR-1080",
+    "seller_name": "Merchant_1080_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-10-01"
+  },
+  {
+    "seller_id": "SLR-1081",
+    "seller_name": "Merchant_1081_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-01-09"
+  },
+  {
+    "seller_id": "SLR-1082",
+    "seller_name": "Merchant_1082_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-06-19"
+  },
+  {
+    "seller_id": "SLR-1083",
+    "seller_name": "Merchant_1083_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-03-02"
+  },
+  {
+    "seller_id": "SLR-1084",
+    "seller_name": "Merchant_1084_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-06-10"
+  },
+  {
+    "seller_id": "SLR-1085",
+    "seller_name": "Merchant_1085_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-04-17"
+  },
+  {
+    "seller_id": "SLR-1086",
+    "seller_name": "Merchant_1086_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-12-26"
+  },
+  {
+    "seller_id": "SLR-1087",
+    "seller_name": "Merchant_1087_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-08-12"
+  },
+  {
+    "seller_id": "SLR-1088",
+    "seller_name": "Merchant_1088_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-07-10"
+  },
+  {
+    "seller_id": "SLR-1089",
+    "seller_name": "Merchant_1089_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-09-15"
+  },
+  {
+    "seller_id": "SLR-1090",
+    "seller_name": "Merchant_1090_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-02-13"
+  },
+  {
+    "seller_id": "SLR-1091",
+    "seller_name": "Merchant_1091_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-01-17"
+  },
+  {
+    "seller_id": "SLR-1092",
+    "seller_name": "Merchant_1092_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-06-23"
+  },
+  {
+    "seller_id": "SLR-1093",
+    "seller_name": "Merchant_1093_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-05-10"
+  },
+  {
+    "seller_id": "SLR-1094",
+    "seller_name": "Merchant_1094_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-06-05"
+  },
+  {
+    "seller_id": "SLR-1095",
+    "seller_name": "Merchant_1095_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-10-17"
+  },
+  {
+    "seller_id": "SLR-1096",
+    "seller_name": "Merchant_1096_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-11-23"
+  },
+  {
+    "seller_id": "SLR-1097",
+    "seller_name": "Merchant_1097_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-04-19"
+  },
+  {
+    "seller_id": "SLR-1098",
+    "seller_name": "Merchant_1098_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-03-22"
+  },
+  {
+    "seller_id": "SLR-1099",
+    "seller_name": "Merchant_1099_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-04-29"
+  },
+  {
+    "seller_id": "SLR-1100",
+    "seller_name": "Merchant_1100_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-05-22"
+  },
+  {
+    "seller_id": "SLR-1101",
+    "seller_name": "Merchant_1101_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2025-01-26"
+  },
+  {
+    "seller_id": "SLR-1102",
+    "seller_name": "Merchant_1102_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-04-08"
+  },
+  {
+    "seller_id": "SLR-1103",
+    "seller_name": "Merchant_1103_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-03-03"
+  },
+  {
+    "seller_id": "SLR-1104",
+    "seller_name": "Merchant_1104_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-06-29"
+  },
+  {
+    "seller_id": "SLR-1105",
+    "seller_name": "Merchant_1105_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-07-31"
+  },
+  {
+    "seller_id": "SLR-1106",
+    "seller_name": "Merchant_1106_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-10-28"
+  },
+  {
+    "seller_id": "SLR-1107",
+    "seller_name": "Merchant_1107_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-06-07"
+  },
+  {
+    "seller_id": "SLR-1108",
+    "seller_name": "Merchant_1108_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-12-16"
+  },
+  {
+    "seller_id": "SLR-1109",
+    "seller_name": "Merchant_1109_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-08-16"
+  },
+  {
+    "seller_id": "SLR-1110",
+    "seller_name": "Merchant_1110_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-07-03"
+  },
+  {
+    "seller_id": "SLR-1111",
+    "seller_name": "Merchant_1111_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2023-09-23"
+  },
+  {
+    "seller_id": "SLR-1112",
+    "seller_name": "Merchant_1112_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-09-11"
+  },
+  {
+    "seller_id": "SLR-1113",
+    "seller_name": "Merchant_1113_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-09-06"
+  },
+  {
+    "seller_id": "SLR-1114",
+    "seller_name": "Merchant_1114_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-12-22"
+  },
+  {
+    "seller_id": "SLR-1115",
+    "seller_name": "Merchant_1115_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2021-11-10"
+  },
+  {
+    "seller_id": "SLR-1116",
+    "seller_name": "Merchant_1116_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-06-14"
+  },
+  {
+    "seller_id": "SLR-1117",
+    "seller_name": "Merchant_1117_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-09-02"
+  },
+  {
+    "seller_id": "SLR-1118",
+    "seller_name": "Merchant_1118_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-09-04"
+  },
+  {
+    "seller_id": "SLR-1119",
+    "seller_name": "Merchant_1119_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-12-07"
+  },
+  {
+    "seller_id": "SLR-1120",
+    "seller_name": "Merchant_1120_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2021-06-18"
+  },
+  {
+    "seller_id": "SLR-1121",
+    "seller_name": "Merchant_1121_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-08-09"
+  },
+  {
+    "seller_id": "SLR-1122",
+    "seller_name": "Merchant_1122_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-09-15"
+  },
+  {
+    "seller_id": "SLR-1123",
+    "seller_name": "Merchant_1123_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2022-11-03"
+  },
+  {
+    "seller_id": "SLR-1124",
+    "seller_name": "Merchant_1124_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-01-09"
+  },
+  {
+    "seller_id": "SLR-1125",
+    "seller_name": "Merchant_1125_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-12-14"
+  },
+  {
+    "seller_id": "SLR-1126",
+    "seller_name": "Merchant_1126_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-12-22"
+  },
+  {
+    "seller_id": "SLR-1127",
+    "seller_name": "Merchant_1127_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-04-24"
+  },
+  {
+    "seller_id": "SLR-1128",
+    "seller_name": "Merchant_1128_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-05-05"
+  },
+  {
+    "seller_id": "SLR-1129",
+    "seller_name": "Merchant_1129_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-01-23"
+  },
+  {
+    "seller_id": "SLR-1130",
+    "seller_name": "Merchant_1130_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-06-25"
+  },
+  {
+    "seller_id": "SLR-1131",
+    "seller_name": "Merchant_1131_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-09-05"
+  },
+  {
+    "seller_id": "SLR-1132",
+    "seller_name": "Merchant_1132_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2021-08-03"
+  },
+  {
+    "seller_id": "SLR-1133",
+    "seller_name": "Merchant_1133_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-03-02"
+  },
+  {
+    "seller_id": "SLR-1134",
+    "seller_name": "Merchant_1134_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-10-10"
+  },
+  {
+    "seller_id": "SLR-1135",
+    "seller_name": "Merchant_1135_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-11-16"
+  },
+  {
+    "seller_id": "SLR-1136",
+    "seller_name": "Merchant_1136_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-02-14"
+  },
+  {
+    "seller_id": "SLR-1137",
+    "seller_name": "Merchant_1137_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2023-03-15"
+  },
+  {
+    "seller_id": "SLR-1138",
+    "seller_name": "Merchant_1138_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-03-12"
+  },
+  {
+    "seller_id": "SLR-1139",
+    "seller_name": "Merchant_1139_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2024-10-10"
+  },
+  {
+    "seller_id": "SLR-1140",
+    "seller_name": "Merchant_1140_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-05-04"
+  },
+  {
+    "seller_id": "SLR-1141",
+    "seller_name": "Merchant_1141_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2021-10-11"
+  },
+  {
+    "seller_id": "SLR-1142",
+    "seller_name": "Merchant_1142_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2022-07-06"
+  },
+  {
+    "seller_id": "SLR-1143",
+    "seller_name": "Merchant_1143_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "East",
+    "onboarding_date": "2023-08-10"
+  },
+  {
+    "seller_id": "SLR-1144",
+    "seller_name": "Merchant_1144_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-09-29"
+  },
+  {
+    "seller_id": "SLR-1145",
+    "seller_name": "Merchant_1145_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2022-05-11"
+  },
+  {
+    "seller_id": "SLR-1146",
+    "seller_name": "Merchant_1146_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Platform-Fulfilled",
+    "home_zone": "South",
+    "onboarding_date": "2024-12-28"
+  },
+  {
+    "seller_id": "SLR-1147",
+    "seller_name": "Merchant_1147_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2024-08-11"
+  },
+  {
+    "seller_id": "SLR-1148",
+    "seller_name": "Merchant_1148_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "North",
+    "onboarding_date": "2022-07-27"
+  },
+  {
+    "seller_id": "SLR-1149",
+    "seller_name": "Merchant_1149_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2023-12-14"
+  },
+  {
+    "seller_id": "SLR-1150",
+    "seller_name": "Merchant_1150_Lon",
+    "seller_tier": "Long-Tail",
+    "fulfillment_model": "Seller-Fulfilled",
+    "home_zone": "West",
+    "onboarding_date": "2024-11-25"
+  }
+]

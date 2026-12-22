@@ -1,0 +1,26 @@
+{
+  "customers": {
+    "raw": 2540,
+    "quarantined": 40,
+    "standardized_in_place": 35,
+    "clean": 2500
+  },
+  "sellers": {
+    "raw": 162,
+    "quarantined": 12,
+    "standardized_in_place": 10,
+    "clean": 150
+  },
+  "orders": {
+    "raw": 12480,
+    "quarantined": 480,
+    "standardized_in_place": 168,
+    "clean": 12000
+  },
+  "shipments": {
+    "raw": 11320,
+    "quarantined": 470,
+    "standardized_in_place": 120,
+    "clean": 10850
+  }
+}

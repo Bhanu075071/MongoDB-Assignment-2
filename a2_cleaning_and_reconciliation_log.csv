@@ -1,0 +1,17 @@
+collection,rule_id,checklist_dimension,anomalies_found,remediation_action,records_quarantined,records_standardized_in_place
+customers,QC-01,Uniqueness,25,Deduplicated by customer_id,25,0
+customers,QC-02,Completeness,15,Quarantined records with null state,15,0
+customers,QC-03,Meaning & Types,35,Canonicalized city_tier variants (Tier-1/tier 1 -> Tier 1),0,35
+sellers,QC-04,Uniqueness,8,Deduplicated by seller_id,8,0
+sellers,QC-05,Completeness,4,Quarantined sellers with null fulfillment_model,4,0
+sellers,QC-06,Meaning & Types,10,Trimmed & canonicalized fulfillment_model enum,0,10
+orders,QC-07,Uniqueness,180,Deduplicated by order_id,180,0
+orders,QC-08,Completeness,80,Quarantined orders with missing order_date,80,0
+orders,QC-09,Relationships,120,Quarantined orders failing customer_id/seller_id FK check,120,0
+orders,QC-10,Validity & Plausibility,100,Quarantined negative values & order_value+freight != grand_total,100,0
+orders,QC-11,Meaning & Types,168,Standardized DD/MM/YYYY dates to ISO-8601 & payment aliases (Cash on Delivery -> COD),0,168
+shipments,QC-12,Uniqueness,160,Deduplicated by shipment_id,160,0
+shipments,QC-13,Relationships,130,Quarantined orphan shipments referencing non-existent order_id,130,0
+shipments,QC-14,Validity & Plausibility,100,Quarantined temporal impossibilities (actual_delivery_date < order_date),100,0
+shipments,QC-15,Validity & Plausibility,80,Quarantined out-of-bounds customer_rating (outside 1–5),80,0
+shipments,QC-16,Meaning & Types,120,Trimmed & canonicalized carrier_partner strings,0,120
